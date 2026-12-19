@@ -1,0 +1,13 @@
+{
+  "sample": "1990Q1 to 2026Q3",
+  "quarters": 147,
+  "correlation_actual_vs_rule": 0.542,
+  "rmse_all": 2.1,
+  "rmse_excluding_zlb": 1.87,
+  "mean_deviation_all": -0.2,
+  "latest_quarter": "2026Q3",
+  "latest_actual": 3.67,
+  "latest_rule": 5.54,
+  "latest_inflation": 3.06,
+  "latest_output_gap": 1.9
+}

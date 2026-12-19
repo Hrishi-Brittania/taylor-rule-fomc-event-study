@@ -1,0 +1,30 @@
+Memo: January 2027 FOMC policy recommendation
+Dec 19, 2026 
+Recommendation
+Hold the target range at 4.00-4.25% at the January 26-27, 2027 meeting (decision on January 27), keep a tightening bias, and resume 25 bp increases at the March 16-17 meeting if fourth-quarter data confirm the 2026Q3 picture.
+The Taylor rule still points to higher rates, so the open question is pace, not direction. The rule fits actual policy loosely (typical miss of 1.87 pp), so a gap of this size does not by itself justify moving at a particular meeting. A trading signal built from the rule’s gap also showed no edge after costs (permutation p = 0.135), another reason to use the rule for direction rather than timing.
+Evidence
+The rule reads 5.54% for 2026Q3, about 1.4 pp above the policy rate the Committee set on December 9.
+• Rule reading: 5.54%, from core PCE inflation of 3.06%, an output gap of 1.9% and r* of 1.0%, against a 2026Q3 average policy rate of 3.67% (a gap of 1.87 pp).
+• Policy rate now: the Committee raised the target range by 25 bp to 4.00-4.25% on December 9, 2026, by a 12-0 vote (Federal Reserve statement). The midpoint is 4.125%. It was the second increase of 2026, after September (Advisor Perspectives).
+• Gap now: about 1.4 pp (5.54 minus 4.125), or about three-quarters of the rule’s typical miss (RMSE of 1.87 pp excluding the zero-lower-bound period). The 1.87 pp gap overstates it, because the 2026Q3 average includes only about two weeks of the September increase.
+• The Committee’s own path: the December projections put the median policy rate at 4.6% at the end of 2027, and markets price two more 25 bp increases (Advisor Perspectives). That moves policy about 0.5 pp toward the rule and still leaves it about 0.9 pp below the 2026Q3 reading.
+Sensitivity of the rule
+The rule stays above the current 4.125% in every combination below except one, so the case for no further tightening needs both a low r* and an output gap near zero.
+Rule value (%), inflation 3.06%    Output gap 0.0%    Output gap 1.0%    Output gap 1.9% (latest)    Output gap 3.0%
+r* = 0.5%    4.09    4.59    5.04    5.59
+r* = 1.0% (baseline)    4.59    5.09    5.54    6.09
+r* = 1.5%    5.09    5.59    6.04    6.59
+r* = 2.0%    5.59    6.09    6.54    7.09
+The rule is r* + inflation + 0.5 × (inflation - 2) + 0.5 × output gap, with r* = 1.0% as the baseline, the value implied by the 5.54% reading. One point of inflation moves the rule 1.5 pp, one point of output gap moves it 0.5 pp. The Committee’s longer-run median policy rate of 3.4% implies a real neutral rate of about 1.4%, which would put the 2026Q3 reading near 5.9%. Inflation would have to fall to about 2.1%, with other inputs unchanged, for the rule to match 4.125%.
+Confidence and what would change my mind
+I am moderately confident on direction (tighter, not looser) and have low confidence on timing (January versus March).
+Direction holds because the rule sits above the policy rate across almost every plausible r* and output gap, and the Committee’s own projections point the same way. Timing is uncertain because the rule misses by about 1.9 pp in a typical quarter and cannot separate one meeting from the next. The weakest input is the 1.9% output gap, which depends on a potential-GDP estimate and is routinely revised. All inputs are 2026Q3 data, before the fourth quarter.
+What would change my mind:
+• Toward a January hike: fourth-quarter inflation re-accelerating, or an output gap above about 3% (rule above 6%).
+• Toward holding through mid-2027: inflation falling toward 2.1%, or an output gap revised to near zero with r* at 0.5%.
+Sources
+• Federal Reserve statement, December 9, 2026
+• Federal Reserve FOMC meeting calendar, last updated December 9, 2026
+• Advisor Perspectives, Fed’s Interest Rate Decision: December 9, 2026
+• Rule inputs and fit statistics: the project’s taylor_rule_summary.json, event_study_tests.txt and signal_tests.txt

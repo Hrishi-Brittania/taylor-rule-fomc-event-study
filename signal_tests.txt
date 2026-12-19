@@ -1,0 +1,4 @@
+train: spearman(rule_gap, 5d 2y change) = 0.036 (p=0.808, n=47)
+test: spearman(rule_gap, 5d 2y change) = 0.302 (p=0.037, n=48)
+test: always long yields -1.98bp/meeting, always short 0.98bp/meeting (net of cost)
+test permutation p-value (mean net pnl vs shuffled outcomes): 0.135

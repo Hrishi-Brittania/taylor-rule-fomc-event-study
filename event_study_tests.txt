@@ -1,0 +1,3 @@
+Welch t-test on |2y move|, surprise (20) vs expected (75): 6.8bp vs 4.9bp, t=1.44, p=0.161
+OLS d2y = a + b*surprise: b=0.026 (se 0.069, p=0.708), R2=0.002, n=95
+Placebo: mean |2y move| on meeting days 5.3bp vs 3.4bp on other days, bootstrap p=0.000

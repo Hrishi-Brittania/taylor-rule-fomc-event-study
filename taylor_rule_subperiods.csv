@@ -1,0 +1,9 @@
+period,quarters,avg_actual,avg_rule,avg_deviation,rmse
+"1990-1999 (Greenspan, post-recession)",40,5.15,3.64,1.5,1.91
+2000-2002 (dot-com bust),12,3.93,2.54,1.39,1.83
+2003-2005 (the 'too low for too long' years),12,1.9,2.79,-0.89,1.1
+2006-2007,8,4.99,4.08,0.91,1.0
+2008-2015 (crisis + zero lower bound),32,0.35,1.02,-0.66,1.09
+2016-2019 (normalisation),16,1.35,2.44,-1.1,1.17
+"2020-2021 (covid, zero rates)",8,0.23,2.97,-2.74,4.36
+2022 onwards (inflation shock + hikes),19,3.96,6.21,-2.25,3.44
